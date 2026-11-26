@@ -1,8 +1,9 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.3.1 effective-5.10 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
-// swift-module-flags: -target x86_64-apple-tvos26.4-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name ApplangaSwiftUI
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
+// swift-compiler-version: Apple Swift version 6.4 effective-5.10 (swiftlang-6.4.0.34.1 clang-2100.3.34.1)
+// swift-module-flags: -target x86_64-apple-tvos16.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name ApplangaSwiftUI
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4
 import Applanga
+import Combine
 import Foundation
 import ObjectiveC
 import Swift
@@ -11,168 +12,172 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 public struct ApplangaLocalizedStringKey {
-  public var localizedStringKey: SwiftUICore.LocalizedStringKey {
+  public var localizedStringKey: SwiftUICore::LocalizedStringKey {
     get
   }
-  public var localized: Swift.String {
+  public var localized: Swift::String {
     get
   }
-  public init(_ value: Swift.String)
+  public init(_ value: Swift::String)
 }
-public typealias ApplangaLocalizationValue = Swift.String.ApplangaLocalizationValue
-extension Swift.String {
+public typealias ApplangaLocalizationValue = Swift::String.ApplangaSwiftUI::ApplangaLocalizationValue
+extension Swift::String {
   public struct ApplangaLocalizationValue {
     @available(iOS 15, *)
-    public var localizationValue: Swift.String.LocalizationValue {
+    public var localizationValue: Swift::String.Foundation::LocalizationValue {
       get
     }
-    public init(_ value: Swift.String)
+    public init(_ value: Swift::String)
   }
 }
 public protocol ApplanagaTextProtocol {
-  init(_ key: ApplangaSwiftUI.ApplangaLocalizedStringKey)
-  init(_ key: ApplangaSwiftUI.ApplangaLocalizedStringKey, comment: Swift.StaticString)
+  init(_ key: ApplangaSwiftUI::ApplangaLocalizedStringKey)
+  init(_ key: ApplangaSwiftUI::ApplangaLocalizedStringKey, comment: Swift::StaticString)
 }
-extension SwiftUICore.Text : ApplangaSwiftUI.ApplanagaTextProtocol {
-  public init(_ key: ApplangaSwiftUI.ApplangaLocalizedStringKey)
-  public init(_ key: ApplangaSwiftUI.ApplangaLocalizedStringKey, comment: Swift.StaticString)
+extension SwiftUICore::Text : ApplangaSwiftUI::ApplanagaTextProtocol {
+  public init(_ key: ApplangaSwiftUI::ApplangaLocalizedStringKey)
+  public init(_ key: ApplangaSwiftUI::ApplangaLocalizedStringKey, comment: Swift::StaticString)
 }
 @available(iOS 16.0, *)
-extension SwiftUI.TextField where Label == SwiftUICore.Text {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, text: SwiftUICore.Binding<Swift.String>, axis: SwiftUICore.Axis)
-  public init(_ titleKey: Swift.String, text: SwiftUICore.Binding<Swift.String>, axis: SwiftUICore.Axis)
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, text: SwiftUICore.Binding<Swift.String>, prompt: SwiftUICore.Text?, axis: SwiftUICore.Axis)
-  public init(_ titleKey: Swift.String, text: SwiftUICore.Binding<Swift.String>, prompt: SwiftUICore.Text?, axis: SwiftUICore.Axis)
+extension SwiftUI::TextField where Label == SwiftUICore::Text {
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, text: SwiftUICore::Binding<Swift::String>, axis: SwiftUICore::Axis)
+  nonisolated public init(_ titleKey: Swift::String, text: SwiftUICore::Binding<Swift::String>, axis: SwiftUICore::Axis)
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, text: SwiftUICore::Binding<Swift::String>, prompt: SwiftUICore::Text?, axis: SwiftUICore::Axis)
+  nonisolated public init(_ titleKey: Swift::String, text: SwiftUICore::Binding<Swift::String>, prompt: SwiftUICore::Text?, axis: SwiftUICore::Axis)
 }
 @available(iOS 15.0, *)
-extension SwiftUI.TextField where Label == SwiftUICore.Text {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, text: SwiftUICore.Binding<Swift.String>, prompt: SwiftUICore.Text?)
-  public init(_ titleKey: Swift.String, text: SwiftUICore.Binding<Swift.String>, prompt: SwiftUICore.Text?)
+extension SwiftUI::TextField where Label == SwiftUICore::Text {
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, text: SwiftUICore::Binding<Swift::String>, prompt: SwiftUICore::Text?)
+  nonisolated public init(_ titleKey: Swift::String, text: SwiftUICore::Binding<Swift::String>, prompt: SwiftUICore::Text?)
 }
-extension SwiftUI.TextField where Label == SwiftUICore.Text {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, text: SwiftUICore.Binding<Swift.String>)
-  public init(_ titleKey: Swift.String, text: SwiftUICore.Binding<Swift.String>)
+extension SwiftUI::TextField where Label == SwiftUICore::Text {
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, text: SwiftUICore::Binding<Swift::String>)
+  nonisolated public init(_ titleKey: Swift::String, text: SwiftUICore::Binding<Swift::String>)
 }
-extension SwiftUI.Button where Label == SwiftUICore.Text {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, action: @escaping () -> Swift.Void)
-  public init(_ titleKey: Swift.String, action: @escaping () -> Swift.Void)
+extension SwiftUI::Button where Label == SwiftUICore::Text {
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, action: @escaping () -> Swift::Void)
+  nonisolated public init(_ titleKey: Swift::String, action: @escaping () -> Swift::Void)
 }
 @available(iOS 14.0, *)
-extension SwiftUI.Label where Title == SwiftUICore.Text, Icon == SwiftUICore.Image {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, image name: Swift.String)
-  public init(_ titleKey: Swift.String, image name: Swift.String)
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, systemImage name: Swift.String)
-  public init(_ titleKey: Swift.String, systemImage name: Swift.String)
+extension SwiftUI::Label where Title == SwiftUICore::Text, Icon == SwiftUICore::Image {
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, image name: Swift::String)
+  nonisolated public init(_ titleKey: Swift::String, image name: Swift::String)
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, systemImage name: Swift::String)
+  nonisolated public init(_ titleKey: Swift::String, systemImage name: Swift::String)
 }
 @available(iOS 16.0, *)
-extension SwiftUI.LabeledContent where Label == SwiftUICore.Text, Content : SwiftUICore.View {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, @SwiftUICore.ViewBuilder content: () -> Content)
-  public init(_ titleKey: Swift.String, @SwiftUICore.ViewBuilder content: () -> Content)
+extension SwiftUI::LabeledContent where Label == SwiftUICore::Text, Content : SwiftUICore::View {
+  public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, @SwiftUICore::ViewBuilder content: () -> Content)
+  public init(_ titleKey: Swift::String, @SwiftUICore::ViewBuilder content: () -> Content)
 }
 @available(iOS 14.0, *)
-extension SwiftUI.Link where Label == SwiftUICore.Text {
-  @_Concurrency.MainActor @preconcurrency public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, destination: Foundation.URL)
-  @_Concurrency.MainActor @preconcurrency public init(_ titleKey: Swift.String, destination: Foundation.URL)
+extension SwiftUI::Link where Label == SwiftUICore::Text {
+  @_Concurrency::MainActor @preconcurrency public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, destination: Foundation::URL)
+  @_Concurrency::MainActor @preconcurrency public init(_ titleKey: Swift::String, destination: Foundation::URL)
 }
 @available(iOS 14.0, *)
-extension SwiftUICore.ModifiedContent where Modifier == SwiftUI.AccessibilityAttachmentModifier {
-  public func accessibilityAction(named nameKey: Swift.String, _ handler: @escaping () -> Swift.Void) -> SwiftUICore.ModifiedContent<Content, Modifier>
+extension SwiftUICore::ModifiedContent where Modifier == SwiftUI::AccessibilityAttachmentModifier {
+  public func accessibilityAction(named nameKey: Swift::String, _ handler: @escaping () -> Swift::Void) -> SwiftUICore::ModifiedContent<Content, Modifier>
 }
-extension SwiftUI.Toggle where Label == SwiftUICore.Text {
-  public init(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, isOn: SwiftUICore.Binding<Swift.Bool>)
-  public init(_ titleKey: Swift.String, isOn: SwiftUICore.Binding<Swift.Bool>)
+extension SwiftUI::Toggle where Label == SwiftUICore::Text {
+  nonisolated public init(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, isOn: SwiftUICore::Binding<Swift::Bool>)
+  nonisolated public init(_ titleKey: Swift::String, isOn: SwiftUICore::Binding<Swift::Bool>)
 }
 @available(iOS 16.0, *)
-extension SwiftUI.Toggle where Label == SwiftUICore.Text {
-  public init<C>(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey, sources: C, isOn: Swift.KeyPath<C.Element, SwiftUICore.Binding<Swift.Bool>>) where C : Swift.RandomAccessCollection
-  public init<C>(_ titleKey: Swift.String, sources: C, isOn: Swift.KeyPath<C.Element, SwiftUICore.Binding<Swift.Bool>>) where C : Swift.RandomAccessCollection
+extension SwiftUI::Toggle where Label == SwiftUICore::Text {
+  nonisolated public init<C>(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey, sources: C, isOn: Swift::KeyPath<C.Element, SwiftUICore::Binding<Swift::Bool>>) where C : Swift::RandomAccessCollection
+  nonisolated public init<C>(_ titleKey: Swift::String, sources: C, isOn: Swift::KeyPath<C.Element, SwiftUICore::Binding<Swift::Bool>>) where C : Swift::RandomAccessCollection
 }
-extension SwiftUICore.View {
-  @_Concurrency.MainActor @preconcurrency public func navigationBarTitle(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey) -> some SwiftUICore.View
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func navigationBarTitle(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey) -> some SwiftUICore::View
   
-  @_Concurrency.MainActor @preconcurrency public func navigationBarTitle(_ titleKey: Swift.String) -> some SwiftUICore.View
+  @_Concurrency::MainActor @preconcurrency public func navigationBarTitle(_ titleKey: Swift::String) -> some SwiftUICore::View
   
 }
 @available(iOS 14.0, *)
-extension SwiftUICore.View {
-  @_Concurrency.MainActor @preconcurrency public func navigationTitle(_ titleKey: ApplangaSwiftUI.ApplangaLocalizedStringKey) -> some SwiftUICore.View
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func navigationTitle(_ titleKey: ApplangaSwiftUI::ApplangaLocalizedStringKey) -> some SwiftUICore::View
   
-  @_Concurrency.MainActor @preconcurrency public func navigationTitle(_ titleKey: Swift.String) -> some SwiftUICore.View
+  @_Concurrency::MainActor @preconcurrency public func navigationTitle(_ titleKey: Swift::String) -> some SwiftUICore::View
   
 }
 @available(iOS 15, *)
 public protocol ApplanagaAttributedStringProtocol {
-  init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions)
-  init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions, comment: Swift.StaticString)
-  init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions, including scope: S.Type) where S : Foundation.AttributeScope
-  init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions, comment: Swift.StaticString, including scope: S.Type) where S : Foundation.AttributeScope
+  init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions)
+  init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions, comment: Swift::StaticString)
+  init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions, including scope: S.Type) where S : Foundation::AttributeScope
+  init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions, comment: Swift::StaticString, including scope: S.Type) where S : Foundation::AttributeScope
   @available(iOS 16, *)
-  init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions)
+  init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions)
   @available(iOS 16, *)
-  init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, comment: Swift.StaticString)
+  init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, comment: Swift::StaticString)
   @available(iOS 16, *)
-  init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, including scope: S.Type) where S : Foundation.AttributeScope
+  init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, including scope: S.Type) where S : Foundation::AttributeScope
   @available(iOS 16, *)
-  init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, comment: Swift.StaticString, including scope: S.Type) where S : Foundation.AttributeScope
+  init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, comment: Swift::StaticString, including scope: S.Type) where S : Foundation::AttributeScope
   @available(iOS 16, *)
-  init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, including scope: Swift.KeyPath<Foundation.AttributeScopes, S.Type>) where S : Foundation.AttributeScope
+  init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, including scope: Swift::KeyPath<Foundation::AttributeScopes, S.Type>) where S : Foundation::AttributeScope
   @available(iOS 16, *)
-  init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, comment: Swift.StaticString, including scope: Swift.KeyPath<Foundation.AttributeScopes, S.Type>) where S : Foundation.AttributeScope
+  init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, comment: Swift::StaticString, including scope: Swift::KeyPath<Foundation::AttributeScopes, S.Type>) where S : Foundation::AttributeScope
 }
 @available(iOS 15, *)
-extension Foundation.AttributedString : ApplangaSwiftUI.ApplanagaAttributedStringProtocol {
-  public init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions = [])
-  public init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions = [], comment: Swift.StaticString)
-  public init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions = [], including scope: S.Type) where S : Foundation.AttributeScope
-  public init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.FormattingOptions = [], comment: Swift.StaticString, including scope: S.Type) where S : Foundation.AttributeScope
+extension Foundation::AttributedString : ApplangaSwiftUI::ApplanagaAttributedStringProtocol {
+  public init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions = [])
+  public init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions = [], comment: Swift::StaticString)
+  public init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions = [], including scope: S.Type) where S : Foundation::AttributeScope
+  public init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::FormattingOptions = [], comment: Swift::StaticString, including scope: S.Type) where S : Foundation::AttributeScope
 }
 @available(iOS 16, *)
-extension Foundation.AttributedString {
-  public init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions)
-  public init(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, comment: Swift.StaticString)
-  public init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, including scope: S.Type) where S : Foundation.AttributeScope
-  public init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, comment: Swift.StaticString, including scope: S.Type) where S : Foundation.AttributeScope
-  public init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, including scope: Swift.KeyPath<Foundation.AttributeScopes, S.Type>) where S : Foundation.AttributeScope
-  public init<S>(localized key: ApplangaSwiftUI.ApplangaLocalizationValue, options: Foundation.AttributedString.LocalizationOptions, comment: Swift.StaticString, including scope: Swift.KeyPath<Foundation.AttributeScopes, S.Type>) where S : Foundation.AttributeScope
+extension Foundation::AttributedString {
+  public init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions)
+  public init(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, comment: Swift::StaticString)
+  public init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, including scope: S.Type) where S : Foundation::AttributeScope
+  public init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, comment: Swift::StaticString, including scope: S.Type) where S : Foundation::AttributeScope
+  public init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, including scope: Swift::KeyPath<Foundation::AttributeScopes, S.Type>) where S : Foundation::AttributeScope
+  public init<S>(localized key: ApplangaSwiftUI::ApplangaLocalizationValue, options: Foundation::AttributedString.Foundation::LocalizationOptions, comment: Swift::StaticString, including scope: Swift::KeyPath<Foundation::AttributeScopes, S.Type>) where S : Foundation::AttributeScope
 }
-extension ApplangaSwiftUI.ApplangaLocalizedStringKey : Swift.ExpressibleByStringInterpolation {
-  public typealias StringInterpolation = SwiftUICore.LocalizedStringKey.StringInterpolation
-  public init(stringInterpolation: SwiftUICore.LocalizedStringKey.StringInterpolation)
-  public init(stringLiteral value: Swift.String)
-  public typealias ExtendedGraphemeClusterLiteralType = Swift.String
-  public typealias StringLiteralType = Swift.String
-  public typealias UnicodeScalarLiteralType = Swift.String
+extension ApplangaSwiftUI::ApplangaLocalizedStringKey : Swift::ExpressibleByStringInterpolation {
+  public typealias StringInterpolation = SwiftUICore::LocalizedStringKey.SwiftUICore::StringInterpolation
+  public init(stringInterpolation: SwiftUICore::LocalizedStringKey.SwiftUICore::StringInterpolation)
+  public init(stringLiteral value: Swift::String)
+  public typealias ExtendedGraphemeClusterLiteralType = Swift::String
+  public typealias StringLiteralType = Swift::String
+  public typealias UnicodeScalarLiteralType = Swift::String
 }
-extension Swift.String.ApplangaLocalizationValue : Swift.ExpressibleByStringInterpolation {
-  public typealias StringInterpolation = SwiftUICore.LocalizedStringKey.StringInterpolation
-  public init(stringInterpolation: SwiftUICore.LocalizedStringKey.StringInterpolation)
-  public init(stringLiteral value: Swift.String)
-  public typealias ExtendedGraphemeClusterLiteralType = Swift.String
-  public typealias StringLiteralType = Swift.String
-  public typealias UnicodeScalarLiteralType = Swift.String
+extension Swift::String.ApplangaSwiftUI::ApplangaLocalizationValue : Swift::ExpressibleByStringInterpolation {
+  public typealias StringInterpolation = SwiftUICore::LocalizedStringKey.SwiftUICore::StringInterpolation
+  public init(stringInterpolation: SwiftUICore::LocalizedStringKey.SwiftUICore::StringInterpolation)
+  public init(stringLiteral value: Swift::String)
+  public typealias ExtendedGraphemeClusterLiteralType = Swift::String
+  public typealias StringLiteralType = Swift::String
+  public typealias UnicodeScalarLiteralType = Swift::String
 }
-extension Swift.DefaultStringInterpolation {
+extension Swift::DefaultStringInterpolation {
   @_hasMissingDesignatedInitializers public class Wrapper {
     @objc deinit
   }
-  public mutating func appendInterpolation(_ string: Swift.String)
-  public mutating func appendInterpolation<Subject>(_ subject: Subject, formatter: Foundation.Formatter? = nil) where Subject : Foundation.ReferenceConvertible
-  public mutating func appendInterpolation<Subject>(_ subject: Subject, formatter: Foundation.Formatter? = nil) where Subject : ObjectiveC.NSObject
+  public mutating func appendInterpolation(_ string: Swift::String)
+  public mutating func appendInterpolation<Subject>(_ subject: Subject, formatter: Foundation::Formatter? = nil) where Subject : Foundation::ReferenceConvertible
+  public mutating func appendInterpolation<Subject>(_ subject: Subject, formatter: Foundation::Formatter? = nil) where Subject : ObjectiveC::NSObject
   @available(iOS 15.0, *)
-  public mutating func appendInterpolation<F>(_ input: F.FormatInput, format: F) where F : Foundation.FormatStyle, F.FormatInput : Swift.Equatable, F.FormatOutput == Swift.String
-  public mutating func appendInterpolation<T>(_ value: T) where T : Swift.CustomStringConvertible, T : Swift.TextOutputStreamable
-  @_disfavoredOverload public mutating func appendInterpolation<T>(_ value: T) where T : Swift.CustomStringConvertible
-  @_disfavoredOverload public mutating func appendInterpolation<T>(_ value: T) where T : SwiftUICore._FormatSpecifiable
-  public mutating func appendInterpolation<T>(_ value: T, specifier: Swift.String) where T : SwiftUICore._FormatSpecifiable
+  public mutating func appendInterpolation<F>(_ input: F.FormatInput, format: F) where F : Foundation::FormatStyle, F.FormatInput : Swift::Equatable, F.FormatOutput == Swift::String
+  public mutating func appendInterpolation<T>(_ value: T) where T : Swift::CustomStringConvertible, T : Swift::TextOutputStreamable
+  @_disfavoredOverload public mutating func appendInterpolation<T>(_ value: T) where T : Swift::CustomStringConvertible
+  @_disfavoredOverload public mutating func appendInterpolation<T>(_ value: T) where T : SwiftUICore::_FormatSpecifiable
+  public mutating func appendInterpolation<T>(_ value: T, specifier: Swift::String) where T : SwiftUICore::_FormatSpecifiable
   @available(iOS 14.0, *)
-  public mutating func appendInterpolation(_ text: SwiftUICore.Text)
+  public mutating func appendInterpolation(_ text: SwiftUICore::Text)
   @available(iOS 15, *)
-  public mutating func appendInterpolation(_ attributedString: Foundation.AttributedString)
+  public mutating func appendInterpolation(_ attributedString: Foundation::AttributedString)
   @available(iOS 14.0, *)
-  public mutating func appendInterpolation(_ date: Foundation.Date, style: SwiftUICore.Text.DateStyle)
+  public mutating func appendInterpolation(_ date: Foundation::Date, style: SwiftUICore::Text.SwiftUICore::DateStyle)
   @available(iOS 14.0, *)
-  public mutating func appendInterpolation(_ dates: Swift.ClosedRange<Foundation.Date>)
-  public mutating func appendInterpolation(_ interval: Foundation.DateInterval)
+  public mutating func appendInterpolation(_ dates: Swift::ClosedRange<Foundation::Date>)
+  public mutating func appendInterpolation(_ interval: Foundation::DateInterval)
   @available(iOS 16.0, *)
-  public mutating func appendInterpolation(timerInterval: Swift.ClosedRange<Foundation.Date>, pauseTime: Foundation.Date? = nil, countsDown: Swift.Bool = true, showsHours: Swift.Bool = true)
+  public mutating func appendInterpolation(timerInterval: Swift::ClosedRange<Foundation::Date>, pauseTime: Foundation::Date? = nil, countsDown: Swift::Bool = true, showsHours: Swift::Bool = true)
+}
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func applangaAutoRefresh() -> some SwiftUICore::View
+  
 }

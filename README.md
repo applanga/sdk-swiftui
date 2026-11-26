@@ -1,6 +1,6 @@
 # Applanga SwiftUI SDK for iOS Localization
 ***
-*Version:* 2.0.235
+*Version:* 2.0.240
 
 *Website:* <https://www.applanga.com> 
 
@@ -19,19 +19,21 @@
 Automatic Push Notification Localization and InfoPlist.strings
 
 ## Installation
+#### Swift Package Manager [[?](https://swift.org/package-manager/)]
+
+##### NOTE: This is only supported in Xcode versions 12+
+
+1: Simply add the repo url https://github.com/applanga/sdk-swiftui as a swift package dependency, and select the latest release tag 
+
 #### CocoaPods [[?](http://cocoapods.org)]
+
+##### NOTE: CocoaPods release is frozen, no more updates will be available for the current last version.
 
 1. Refer to CocoaPod’s [Getting Started Guide](http://cocoapods.org/#getstarted) for detailed instructions about CocoaPods.
 
 2. After you have created your Podfile, insert this line of code: `pod 'ApplangaSwiftUI'`, to be able to do screenshots during UI Tests insert `pod 'ApplangaUITest'` for your UI Test Target.
 
 3. Once you have done so, re-run **pod install** from the command line.
-
-#### Swift Package Manager [[?](https://swift.org/package-manager/)]
-
-##### NOTE: This is only supported in Xcode versions 12+
-
-1: Simply add the repo url https://github.com/applanga/sdk-swiftui as a swift package dependency, and select the latest release tag 
 
 ## Configuration
 
@@ -200,9 +202,11 @@ See: https://www.applanga.com/docs/integration-documentation/ios#configuration
 
 4. **Screenshot Capturing**
  	
-	The best method to take screenshots for your translations with SwiftUI is doing your screenshots within UITests as described in [Automated during UITests](#Automated-during-UITests).
+	The best method to take screenshots for your translations in SwiftUI apps, is within UITests as described in [Automated during UITests](https://www.applanga.com/docs/integration-documentation/ios#Automated-during-UITests).
 
+	
 	To enable the collection of string positions on your screen with SwiftUI you need to enable the applanga ID mode, which means that every string will shown by its ID and not by its localization. This is the only method to be 100% accurate on linking the correct ids with their positions to the screenshot.
+	
 	To enable the applanga show ID mode pass the parameter to your ApplangaUITest instance:
 
 	```swift
@@ -212,3 +216,12 @@ See: https://www.applanga.com/docs/integration-documentation/ios#configuration
 	```
 
 	A good practice is to take all your screenshots with show id mode enabled once and then take all screenshots without the show id mode. Then all screenshots have the correct translations linked to them and you still can see the screenshot with the actual translations.
+
+
+	Another option, is using `isSwiftUI: true` in the `takeScreenshot` method:
+
+	```swift
+	wait(for: [applangaUITest!.takeScreenshot(tag: "ScreenName", isSwiftUI: true)], timeout: 10.0)
+	```
+
+	This does not require the ID mode, but might be less accurate. You can also perform the screenshot directly using the test menu overlay.

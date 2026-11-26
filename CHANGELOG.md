@@ -5,6 +5,12 @@
 *Applanga iOS Documentation:* <https://www.applanga.com/docs-integration/ios> 
 ***
 
+### Version 2.0.240 (26 Nov 2026)
+- ApplangaUITest.takeScreenshot supports a new argument to better detect strings in swiftUI apps 
+- updated the minimum deployment targets to iOS 16, tvOS 16
+- cocoapods deprecation notice: this is the final version, future versions ship via SPM only
+
+---
 ### Version 2.0.235 (27 May 2026)
 #### Added
 - updated the base applanga sdk version

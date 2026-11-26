@@ -6,51 +6,51 @@
 	<dict>
 		<key>Headers/ApplangaSwiftUI-Swift.h</key>
 		<data>
-		CVyKlWDbZhBclWp+rz4qI+25apY=
+		wyjdGs+My8EIR0J1PnMrktICciI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		rUPTTzZKc9kFJYp8u1zzuAr/fZc=
+		0ernJiWaLP0uoC1rfLNqMUVCT6o=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		IcGV7H4+zYvNoE8mj4EsHXjRKSw=
+		eCVEAvMoGhtYvfq5lnpB2/lb+1w=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		0+DisWdraeCZ+c+wSG7/rA0K0X8=
+		+LU20v4d+KiPwayiG2WK2HSUiXY=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		tD/nUg1biAPDupiYLj84H1W2kd0=
+		OlwiQy9dzq8kAAkzYOOpOtYo8ag=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		0+DisWdraeCZ+c+wSG7/rA0K0X8=
+		+LU20v4d+KiPwayiG2WK2HSUiXY=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		bx6PWNVeU1Hh7HjZo8vMGSMNDq0=
+		6XFIn1MNAVmYetvTLD8mGh8JYQ8=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		IcGV7H4+zYvNoE8mj4EsHXjRKSw=
+		eCVEAvMoGhtYvfq5lnpB2/lb+1w=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		LjOqiyOZnfL2wr4MVv2M/AEKzOg=
+		9xUZN2esDtl3gH5DK8tBudafPTY=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ABELqhdGzPb0LASevGxmDoi8P8E=
+		ome+LR1yR8/tNZ6XCBtrQ90iaJY=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		LjOqiyOZnfL2wr4MVv2M/AEKzOg=
+		9xUZN2esDtl3gH5DK8tBudafPTY=
 		</data>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		m554WcupOzNYXT+c+W/KZnXtw0E=
+		hXKQ434826Y1s4/OwWvfFoaevEQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,77 +63,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			E4sNwdlX94j+eexsgUXRhAQr1RsZycM0QxmwfY0TmXc=
+			qz9OU0bw++T4Tun40rXL3jwf742nV7FKAUjg+ByQtDQ=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zjH5mEozlUVd7l09tUv0mhlmkjJCVp7anMbAObXc0ec=
+			3j32hszzru9yH3+tXLofJtJCRT6zKcuj2PN28VHqDaE=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TMYAuvAHY5pEHu2XNvZ146wVimh15Xpw6968A3pmN9E=
+			CgjjOsVhqWG5LDGv+ynfWHCYflImKEl/IWMfd08SI4s=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			nEV7x3iChD0YH6fNOT4KEFiZUDrWt2VVg7e54hGwyCU=
+			6XlPU0Fwtb/UFA+WLM3TrH3M/h8HCFxQBwxu0KLGSAY=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			TMYAuvAHY5pEHu2XNvZ146wVimh15Xpw6968A3pmN9E=
+			CgjjOsVhqWG5LDGv+ynfWHCYflImKEl/IWMfd08SI4s=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3rnPaB9Ly4F9HpRmtg0SFzkSTM1qF1sfmfG1LQAtenc=
+			BQo+2AXIgrlvwVQD+xrLHG48LhWQLsFaSMURHIihe/w=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zjH5mEozlUVd7l09tUv0mhlmkjJCVp7anMbAObXc0ec=
+			3j32hszzru9yH3+tXLofJtJCRT6zKcuj2PN28VHqDaE=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1MfzQM7vYc6Q5H+2xkW4ObKfNx2eRO1VbV0S8Oc6zkk=
+			Gimiz0FSYc8R5paexLDzmKuZ97LECNC5o3czYx8p4lM=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2emr5LoJCQph0jN07nkmpJvoXH6sQVa9gq025q610tI=
+			Uc5AwuP4m54qhjEyNX8ZqQXZ+sIKc21pK4uzvHh3sZ0=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1MfzQM7vYc6Q5H+2xkW4ObKfNx2eRO1VbV0S8Oc6zkk=
+			Gimiz0FSYc8R5paexLDzmKuZ97LECNC5o3czYx8p4lM=
 			</data>
 		</dict>
 		<key>Modules/ApplangaSwiftUI.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			4cg3WoqvANXJjzP+meSt29VrofS8e42bMZWh7rq7img=
+			00c3K3zJnwXLDzWmd5zLP5zMMdsva0WK+qlgxixih6U=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
